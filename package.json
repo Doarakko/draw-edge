@@ -2,7 +2,7 @@
   "name": "draw-edge",
   "version": "0.0.0",
   "devDependencies": {
-    "@biomejs/biome": "2.4.4",
+    "@biomejs/biome": "2.6.12",
     "@cloudflare/workers-types": "5.20261203.1",
     "typescript": "7.0.2",
     "wrangler": "4.171.0"
